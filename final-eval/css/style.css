@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0px;
+    font-family:'Roboto', sans-serif;
+    background-color: #061526;
+    color: #fff;
+}
+img {
+    width: 100%;
+    object-fit: cover;
+}
+.container {
+    width: 80%;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: #1c2935;
+    text-align: center;
+}
+.header {
+    padding: 30px;
+    background-color: #002244;
+    border-bottom: 5px solid #c60c30;
+}
+h1 {
+    font-size: 20px;
+    text-transform: uppercase;
+} 
+.header h2 {
+    font-family: 'Oswald' , sans-serif;
+    font-size: 48px;
+    margin: 10px;
+} 
+.header h3 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 28px;
+}
+.header p {
+    font-size: 18px;
+}
+.teams {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 30px;
+}
+.team {
+    width: 40%;
+}
+.team img {
+    width: 100%;
+    max-width: 180px;
+}
+.team h3 {
+    font-size: 18px;
+}
+.vs {
+    color: #69b328;
+    font-family: 'Oswald' , sans-serif;
+    font-size: 28px;
+}
+.party-info {
+    padding: 25px;
+}
+.party-info h2 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 28px;
+}
+.party-info p {
+    font-size: 18px;
+}
+.rsvp {
+    padding: 25px;
+}
+.rsvp a {
+    display: inline-block;
+    padding: 15px 25px;
+    margin: 10px;
+    color: #ffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+.rsvp a.patriots-btn {
+    background-color: #c60c30;
+}
+.rsvp a.seahawks-btn {
+    background-color: #69b328;
+    color: #061526;
+}
+.rsvp a:hover {
+    background-color: #283ab3;
+    color: #061526;
+}
+.footer {
+    padding: 15px;
+    font-size: 18px;
+    color: #b0b7bc;
+}
