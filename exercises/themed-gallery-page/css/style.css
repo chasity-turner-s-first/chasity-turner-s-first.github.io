@@ -1,0 +1,139 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0px;
+    font-family: sans-serif;
+    background-color: #161418;
+    color: #f6f2ed;
+}
+img {
+    width: 100%;
+    object-fit: cover;
+}
+.site-header {
+    background-color: #161418;
+    padding: 20px 5%;
+}
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.brand {
+    color: #f6f2ed;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 2px;
+}
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    margin: 0px;
+    padding: 0px;
+}
+.nav-links a {
+    color: #f6f2ed;
+    text-decoration: none;
+    font-size: 16px;
+}
+.nav-links a:hover {
+    color: #e89124;
+}
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url(../images/surreal5.jpg);
+    background-size: cover;
+    background-position: center center;
+    height: 100vh;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+.hero-content {
+    max-width: 800px;
+    padding: 20px;
+}
+.hero-label {
+    font-size: 14px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+.hero-content h1 {
+    font-size: 64px;
+    margin: 0px;
+}
+.hero-content p {
+    font-size: 18px;
+    margin: 12px 0px 36px;
+}
+.hero-content .hero-btn {
+    font-size: 18px;
+    background-color: #e89124;
+    color: #161418;
+    padding: 12px 24px;
+    text-decoration: none;
+    display: inline-block;
+}
+.hero-content .hero-btn:hover {
+    background-color:#f6f2ed ;
+}
+.gallery-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+.gallery-heading h2 {
+    font-size: 36px;
+    margin: 10px 0px;
+}
+.gallery-heading .hero-label {
+    color: #e89124;
+}
+.cropped-grid-gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+.cropped-grid-gallery img{
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+}
+.about-selection {
+    background-color: #211d24;
+    padding: 80px 10%;
+    text-align: center;
+    color: #f6f2ed;
+}.about-selection .hero-label {
+    color: #e89124;
+}
+.about-selection p {
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 850px;
+    margin: 0px auto;
+}
+.about-selection h2 {
+    font-size: 36px;
+    margin: 15px 0px;
+}
+.site-footer {
+    background-color: #0d0c0f;
+    color: #f6f2ed;
+    text-align: center;
+    padding: 40px 20px;
+}
+.site-footer h2 {
+    font-size: 14px;
+}
+.site-footer p {
+    font-size: 14px;
+}
+.site-footer .copy {
+    color: #a8a2aa;
+}

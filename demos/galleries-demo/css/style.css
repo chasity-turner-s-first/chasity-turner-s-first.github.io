@@ -28,3 +28,19 @@ img {
 .cropped-grid-gallery img {
     height: 100%;
 }
+.horizontal-masonary-gallery{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+.horizontal-masonary-gallery img{
+    height: 250px;
+    flex: 1;
+}
+.vertical-masonary-gallery {
+    columns: 3 auto;
+    column-gap: 24px;
+}
+.vertical-masonary-gallery img {
+    margin-bottom: 24px;
+}
