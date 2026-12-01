@@ -97,6 +97,7 @@ img {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     gap: 20px;
+    padding: 80px 5%;
 }
 .cropped-grid-gallery img{
     width: 100%;
