@@ -21,6 +21,7 @@ img {
     color: #e8e6e1;
     font-size: 24px;
     font-weight: bold;
+    margin-bottom: 24px;;
 }
 #logo:hover {
     color: #6685d8;
@@ -131,13 +132,13 @@ nav a:hover {
     font-weight: bold;
 }
 .info-card a:hover {
-    color: #e89124;
+    color: #e8e6e1;
 }
 footer {
     text-align: center;
     padding: 24px;
-    background-color: #161418;
-    color: white;
+    background-color: #303236;
+    color: #a6a6a6;
 }
 /* tablet */
 @media (max-width: 700px) {
@@ -153,6 +154,11 @@ footer {
 }
 /* mobile */
 @media (max-width: 480px) {
+    #logo {
+        display: block;
+        text-align: center;
+        width: 100%;
+    }
     nav ul {
         flex-wrap: wrap;
         gap: 15px;
@@ -162,12 +168,14 @@ footer {
     }
     .info-cards {
         grid-template-columns: 1fr;
-        
     }
      .hero {
         height: 350px;
     }
     .hero-content h1 {
         font-size: 30px;
+    }
+    .gallery-grid img {
+        height: 300px;
     }
 }
